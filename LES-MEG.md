@@ -32,3 +32,15 @@ Alt er gratis bortsett frå domenet.
 
 ## Oppdatere lager
 Opne `lager.json` på GitHub, trykk blyanten, endre tala og trykk **Commit changes**.
+
+## Lager på e-post (valfritt, gratis)
+Då oppdaterer de lagerstatusen ved å sende ein e-post til dykk sjølve med emnet **Lager 4**.
+
+Oppsett, éin gong, helst på PC eller iPad:
+1. Logg inn på Gmail-kontoen som får bestillingane, og gå til **script.google.com**.
+2. Trykk **Nytt prosjekt**, slett alt i ruta og lim inn heile innhaldet i `lager-epost.gs`.
+3. Lagre. Vel funksjonen **oppsett** i menyen øvst og trykk **Køyr**. Gi løyve når Google spør (Avansert → Gå til prosjektet).
+4. Trykk **Implementer → Ny implementering**, vel typen **Nettapp**, set *Køyr som* til **Meg** og *Kven har tilgang* til **Alle**, og trykk **Implementer**.
+5. Kopier lenkja som sluttar på `/exec` og lim ho inn i `lagerUrl:""` i `index.html`, eller send ho til Claude.
+
+Bruk: send ein e-post **til deg sjølv** med emnet `Lager 3`. Innan om lag 5 minutt får du eit svar, og nettsida viser 3 benkar. `Lager 0` gir «Utselt, kan bestillast».

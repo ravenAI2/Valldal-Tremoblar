@@ -264,6 +264,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 const OPPSETT={
   epost:"ingjiiii@gmail.com",   // bestillingane går hit
   visEpost:true,                // vis adressa på sida
+  lagerUrl:"",                  // lenkja frå Google Apps Script (lager på e-post). Tom = bruk lager.json
   autosvar:"Tusen takk for at du valde Valldal Tremøblar EB! Vi har fått bestillinga di. Vi skal sjå på henne og kome tilbake til deg med pris så snart vi kan.\n\nMed venleg helsing\nValldal Tremøblar EB\nElevbedrift ved Valldal skule",
 };
 /* Lagerstatus står i fila lager.json */
@@ -285,7 +286,7 @@ $('form').action='https://formsubmit.co/'+OPPSETT.epost;
 $('h-auto').value=OPPSETT.autosvar.replace(/\\n/g,'\n');
 $('h-next').value=new URL('takk.html',location.href).href;
 if(OPPSETT.visEpost&&OPPSETT.epost){$('mail').textContent=OPPSETT.epost;$('mail').href='mailto:'+OPPSETT.epost;$('mailrow').hidden=false}
-fetch('lager.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+fetch(OPPSETT.lagerUrl||'lager.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const rows=Object.entries(d).filter(([k])=>!k.startsWith('_'));
   if(!rows.length)return;const box=$('stock');box.textContent='';
   for(const [k,v] of rows){const r=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=k;s.textContent=typeof v==='number'?(v>0?v+' stk':'Utselt, kan bestillast'):String(v);r.append(b,s);box.append(r)}
