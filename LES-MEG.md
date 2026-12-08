@@ -33,14 +33,15 @@ Alt er gratis bortsett frå domenet.
 ## Oppdatere lager
 Opne `lager.json` på GitHub, trykk blyanten, endre tala og trykk **Commit changes**.
 
-## Lager på e-post (valfritt, gratis)
-Då oppdaterer de lagerstatusen ved å sende ein e-post til dykk sjølve med emnet **Lager 4**.
+## Google-skriptet (bestillingar, autosvar og lager på e-post)
+Erstattar FormSubmit når det er sett opp. Gratis, køyrer på Gmail-kontoen.
 
-Oppsett, éin gong, helst på PC eller iPad:
-1. Logg inn på Gmail-kontoen som får bestillingane, og gå til **script.google.com**.
-2. Trykk **Nytt prosjekt**, slett alt i ruta og lim inn heile innhaldet i `lager-epost.gs`.
-3. Lagre. Vel funksjonen **oppsett** i menyen øvst og trykk **Køyr**. Gi løyve når Google spør (Avansert → Gå til prosjektet).
-4. Trykk **Implementer → Ny implementering**, vel typen **Nettapp**, set *Køyr som* til **Meg** og *Kven har tilgang* til **Alle**, og trykk **Implementer**.
-5. Kopier lenkja som sluttar på `/exec` og lim ho inn i `lagerUrl:""` i `index.html`, eller send ho til Claude.
+Oppsett, éin gong, helst på PC eller iPad, logga inn på kontoen som skal få bestillingane:
+1. Gå til **script.google.com**, trykk **Nytt prosjekt**, slett alt og lim inn heile `valldal-skript.gs`.
+2. Skriv eventuelt svaradressa i `SVARADRESSE` (t.d. post@valldaltremoblar.no). Lagre.
+3. Vel funksjonen **oppsett** øvst og trykk **Køyr**. Gi løyve (Avansert → Gå til prosjektet).
+4. **Implementer → Ny implementering → Nettapp**. *Køyr som*: **Meg**. *Kven har tilgang*: **Alle**. Trykk **Implementer**.
+5. Kopier lenkja som sluttar på `/exec`, og lim ho inn i `skriptUrl:""` i `index.html` (eller send ho til Claude).
 
-Bruk: send ein e-post **til deg sjølv** med emnet `Lager 3`. Innan om lag 5 minutt får du eit svar, og nettsida viser 3 benkar. `Lager 0` gir «Utselt, kan bestillast».
+Lager: send ein e-post **til deg sjølv** med emnet `Lager 3`. Innan 5 minutt får du svar, og nettsida viser 3. `Lager 0` = utselt.
+Grense: Google lèt ein gratis Gmail-konto sende om lag 100 e-postar i døgnet, det vil seie rundt 50 bestillingar.
