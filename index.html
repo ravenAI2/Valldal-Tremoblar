@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valldal Tremøblar EB</title>
+<meta name="claude:search" content="Nettside for ei elevbedrift som lagar utemøblar i treverk for hand. Viser standardbenken på lager med pris og mål, spesialbestillingar som blomsterpotter og møblar etter mål, biletgalleri, teamet og eit bestillingsskjema. Svart og gull, som ein eksklusiv snekkarverkstad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: ein stolt lokal snekkarverkstad, roleg og sikker, ikkje mas
+   IDEA   prislista og skiltet på veggen i ein gammal møbelverkstad: svart tavle, gullskrift, tynne linjer
+   PICTURE benkefoto i full breidde, varmt tre mot mørkt
+   COLOUR nesten-svart #0e0d0b dominerer, varmt gull #c9a254 som einaste farge, tre-tonane i fotoa gjer resten
+   TYPE   Libre Baskerville (overskrifter) + Work Sans (tekst)
+   LAYOUT laptop: foto over heile breidda med tittel nedst til venstre; mobil: logo, tittel, foto, knapp */
+:root{color-scheme:dark;--bg:#0e0d0b;--bg2:#17150f;--ink:#efe8d8;--soft:#a9a08c;--gold:#c9a254;--gold2:#e2c27a;--line:#3a3325}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px)}
+a{color:var(--gold2)}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;font:600 16px "Work Sans",sans-serif;text-decoration:none;border:1px solid var(--gold);color:var(--bg);background:var(--gold);cursor:pointer}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--gold2)}.btn.ghost:hover{background:#c9a2541a}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:#0e0d0bee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;margin-right:auto;font-family:"Libre Baskerville",serif;font-size:17px}
+.brand img{width:46px;height:46px}
+.nav nav{display:flex;flex-wrap:wrap}
+.nav nav a{color:var(--ink);text-decoration:none;padding:12px 12px;font-size:15px}
+.nav nav a:hover{color:var(--gold2)}
+@media(max-width:640px){.brand span{display:none}.nav nav a{padding:10px 8px}}
+</style>
+<header class="nav"><div class="in">
+  <a class="brand" href="#top"><img src="img/logo-gull.png" alt=""><span>Valldal Tremøblar</span></a>
+  <nav><a href="#benken">Standardbenk</a><a href="#spesial">Etter mål</a><a href="#bilete">Bilete</a><a href="#oss">Om oss</a><a href="#bestill">Bestill</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;min-height:min(86svh,780px);display:grid;align-items:end;padding:0}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e0d0bf2 0%,#0e0d0bb3 38%,#0e0d0b00 70%),linear-gradient(0deg,#0e0d0b 0%,#0e0d0b00 35%)}
+.hero .txt{position:relative;z-index:1;max-width:1180px;width:100%;margin:0 auto;padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.hero .mark{width:120px;margin-bottom:24px}
+.hero h1{font-size:clamp(36px,5vw,60px);max-width:12em}
+.hero p{max-width:32em;color:#d8cfbb;margin:20px 0 30px;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){.hero{min-height:0;display:block}.hero>img{position:static;height:340px}.hero::after{display:none}.hero .txt{padding-top:28px}.hero .mark{display:none}}
+</style>
+<section class="hero" id="top">
+  <img src="img/benk-1.jpg" alt="Standardbenken i lyst treverk, sett på skrå framfrå" width="1400" height="1195">
+  <div class="txt">
+    <img class="mark" src="img/logo-gull.png" alt="Valldal Tremøblar">
+    <h1>Alle slags utemøblar i tre, laga for hand i Valldal</h1>
+    <p>Vi er ei elevbedrift ved Valldal skule. Standardbenken har vi alltid på lager. Alt anna lagar vi på bestilling: du gir oss mål og design, så byggjer vi det.</p>
+    <div class="cta"><a class="btn" href="#bestill">Bestill</a><a class="btn ghost" href="#spesial">Slik fungerer spesialbestilling</a></div>
+  </div>
+</section>
+
+<style>
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip div div{padding:22px 20px 22px 0}
+.strip div div+div{border-left:1px solid var(--line);padding-left:20px}
+.strip b{display:block;font:400 24px "Libre Baskerville",serif;color:var(--gold2);white-space:nowrap}
+.strip span{font-size:15px;color:var(--soft)}
+@media(max-width:600px){.strip .wrap{grid-template-columns:minmax(0,1fr)}.strip div div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+</style>
+<div class="strip"><div class="wrap">
+  <div><b>1 700 kr</b><span>Standardbenk, 180 cm, alltid på lager</span></div>
+  <div><b>Alt av utemøblar</b><span>Blomsterpotter, bord, benkar og meir</span></div>
+  <div><b>Ditt design</b><span>Du gir mål og design, vi gir pris</span></div>
+</div></div>
+
+<style>
+.prod .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.prod figure{margin:0}
+.prod figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.prod figcaption{font-size:14px;color:var(--soft);padding-top:10px}
+.lead{color:#d8cfbb;margin:18px 0 28px}
+.list{border-top:1px solid var(--gold);margin-bottom:28px}
+.list div{display:flex;gap:10px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.list dt{flex:none}
+.list i{flex:1;border-bottom:1px dotted #5a5140;transform:translateY(-5px)}
+.list dd{margin:0;color:var(--soft);text-align:right;max-width:60%}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.price strong{font:400 48px "Libre Baskerville",serif;color:var(--gold2);white-space:nowrap}
+.price span{color:var(--soft)}
+.stock{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);margin-bottom:22px}
+.stock::before{content:"";width:9px;height:9px;border-radius:50%;background:#7fb36a}
+@media(max-width:780px){.prod .wrap{grid-template-columns:minmax(0,1fr)}.prod figure img{aspect-ratio:1}}
+</style>
+<section class="band prod" id="benken"><div class="wrap">
+  <figure><img src="img/benk-2.jpg" alt="Standardbenken frå andre sida, med avrunda setebord" loading="lazy"><figcaption>Standardbenken, rett frå verkstaden</figcaption></figure>
+  <div>
+    <h2>Standardbenken</h2>
+    <p class="lead">Ein tung og stødig benk med plass til tre. Breie plankar i sete og rygg, avrunda hjørne og skråstag under som held han stiv i mange år.</p>
+    <span class="stock">På lager no</span>
+    <dl class="list">
+      <div><dt>Lengde</dt><i></i><dd>180 cm</dd></div>
+      <div><dt>Sete</dt><i></i><dd>To breie bord, runde hjørne</dd></div>
+      <div><dt>Rygg</dt><i></i><dd>To breie bord</dd></div>
+      <div><dt>Understell</dt><i></i><dd>Kraftige bein og skråstag</dd></div>
+      <div><dt>Passar til</dt><i></i><dd>Hage, terrasse, hytte, bryggje</dd></div>
+    </dl>
+    <div class="price"><strong>1 700 kr</strong><span>per benk</span></div>
+    <a class="btn" href="#bestill">Bestill benk</a>
+  </div>
+</div></section>
+
+<style>
+.spec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spec .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:40px}
+.spec .top p{color:#d8cfbb;margin:0}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--gold)}
+.kinds article{padding:26px 24px 8px 0}
+.kinds article+article{border-left:1px solid var(--line);padding-left:24px}
+.kinds h3{font-size:22px;color:var(--gold2);margin-bottom:10px}
+.kinds p{color:var(--soft);margin:0 0 12px;font-size:16px}
+.steps{list-style:none;counter-reset:s;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px}
+.steps li::before{content:counter(s);grid-row:span 2;font:400 40px/1 "Libre Baskerville",serif;color:var(--gold)}
+.steps b{font-weight:600}.steps span{color:var(--soft);font-size:16px}
+@media(max-width:780px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:780px){.spec .top,.kinds{grid-template-columns:minmax(0,1fr)}.kinds article+article{border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band spec" id="spesial"><div class="wrap">
+  <div class="top">
+    <h2>Vi lagar alt av utemøblar, etter ditt design</h2>
+    <p>Utanom standardbenken har vi ingen faste modellar. Du fortel oss kva du vil ha, kor stort det skal vere og korleis det skal sjå ut. Så gir vi deg ein pris før vi byrjar å byggje.</p>
+  </div>
+  <ol class="steps">
+    <li><b>Send mål og design</b><span>Skriv mål i skjemaet og forklar korleis du vil ha det. Ei enkel teikning eller eit bilete du har sett, hjelper mykje.</span></li>
+    <li><b>Vi gir deg pris</b><span>Vi ser på bestillinga og svarer deg på e-post med pris og når det kan vere ferdig.</span></li>
+    <li><b>Vi byggjer det</b><span>Når du har sagt ja, lagar vi møbelet for hand på verkstaden.</span></li>
+  </ol>
+  <div class="kinds">
+    <article><h3>Blomsterpotter</h3><p>Potter og kasser i tre til trapp, terrasse og hage, i den storleiken og forma du vil ha.</p></article>
+    <article><h3>Bord og anna</h3><p>Hagebord, sitjegrupper, kasser og andre utemøblar. Har du ein idé, så lagar vi det.</p></article>
+    <article><h3>Benkar etter mål</h3><p>Vi kan lage benkar i andre lengder og former. Det kostar ekstra, så standardbenken frå lageret er det rimelegaste valet.</p></article>
+  </div>
+</div></section>
+
+<style>
+.gal .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.gal .head p{margin:10px 0 0;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(160px,18vw,230px);gap:10px}
+.grid figure{margin:0;position:relative;overflow:hidden}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.grid figure:hover img{transform:scale(1.03)}
+.grid figcaption{position:absolute;left:0;bottom:0;right:0;padding:24px 12px 10px;font-size:14px;background:linear-gradient(0deg,#0e0d0bd9,#0e0d0b00)}
+.grid .w{grid-column:span 2}.grid .t{grid-row:span 2}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
+</style>
+<section class="band gal" id="bilete"><div class="wrap">
+  <div class="head"><div><h2>Frå verkstaden</h2><p>Alle bileta er av benkar vi har laga sjølve.</p></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.about{border-top:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.about .logo{width:100%;max-width:340px}
+.about p{color:#d8cfbb}
+.team{margin:32px 0 0;border-top:1px solid var(--gold)}
+.team div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.team dt{font-family:"Libre Baskerville",serif}
+.team dd{margin:0;color:var(--soft)}
+@media(max-width:780px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about .logo{max-width:200px}}
+@media(max-width:460px){.team div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band about" id="oss"><div class="wrap">
+  <img class="logo" src="img/logo-gull.png" alt="Logoen til Valldal Tremøblar: fjell, fjord og ein benk i ein sirkel" loading="lazy">
+  <div>
+    <h2>Fire elevar og ein verkstad</h2>
+    <p>Valldal Tremøblar EB er ei elevbedrift ved Valldal skule. Vi teiknar, sagar, skrur og sel alt sjølve. Når du kjøper av oss, får du eit solid møbel og støttar lokal ungdom som lærer å drive bedrift.</p>
+    <dl class="team" id="team"></dl>
+  </div>
+</div></section>
+
+<style>
+.order{background:var(--bg2);border-top:1px solid var(--line)}
+.order .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px)}
+.order p{color:#d8cfbb}
+.info{margin-top:28px;border-top:1px solid var(--line)}
+.info div{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.info b{min-width:6em;font-weight:500;color:var(--gold2)}
+.form{display:grid;gap:18px;border:1px solid var(--line);padding:clamp(20px,3vw,34px);background:var(--bg)}
+.form label{font-size:15px;font-weight:500;display:grid;gap:7px}
+.form input,.form select,.form textarea{font:16px "Work Sans",sans-serif;padding:13px 14px;border:1px solid #4a4231;border-radius:0;background:#14120e;color:var(--ink);width:100%}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--gold)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
+.sum strong{font:400 30px "Libre Baskerville",serif;color:var(--gold2);white-space:nowrap}
+.out{display:none;border-left:2px solid var(--gold);background:#1c1912;padding:14px 16px;font-size:15px;white-space:pre-wrap}
+.out.on{display:block}
+@media(max-width:780px){.order .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.row{grid-template-columns:minmax(0,1fr)}}
+.stockh{font-size:20px;color:var(--gold2);margin:32px 0 0}
+.form button:disabled{opacity:.6;cursor:wait}
+</style>
+<section class="band order" id="bestill"><div class="wrap">
+  <div>
+    <h2>Bestilling</h2>
+    <p>Bestill standardbenken frå lageret, eller send oss mål og design for noko anna. Du får ein e-post med ein gong som stadfestar at vi har fått bestillinga. Etterpå svarer vi deg med pris.</p>
+    <div class="info">
+      <div><b>Stad</b><span>Valldal skule, Valldal</span></div>
+      <div><b>Sal</b><span>Markus Hjelle</span></div>
+      <div id="mailrow" hidden><b>E-post</b><span><a id="mail" href="#"></a></span></div>
+    </div>
+    <h3 class="stockh">På lager no</h3>
+    <div class="info" id="stock"><div><b>Standardbenk</b><span>Alltid på lager</span></div></div>
+  </div>
+  <form class="form" id="form" method="POST" action="#">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_subject" id="h-subject" value="Ny bestilling frå nettsida">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" id="h-next" value="">
+    <input type="hidden" name="_autoresponse" id="h-auto" value="">
+    <input type="hidden" name="Pris" id="h-pris" value="">
+    <div class="row">
+      <label for="f-name">Namn<input id="f-name" name="Namn" autocomplete="name" required></label>
+      <label for="f-tel">Telefon<input id="f-tel" name="Telefon" type="tel" autocomplete="tel"></label>
+    </div>
+    <label for="f-mail">E-post (så vi kan svare deg)<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <div class="row">
+      <label for="f-prod">Produkt<select id="f-prod" name="Produkt">
+        <option value="Standardbenk, 180 cm (frå lager)" data-p="1700">Standardbenk, 180 cm (frå lager)</option>
+        <option value="Blomsterpotte (spesialbestilling)" data-p="0">Blomsterpotte</option>
+        <option value="Bord (spesialbestilling)" data-p="0">Bord</option>
+        <option value="Benk etter mål (spesialbestilling, kostar ekstra)" data-p="0">Benk etter mål (kostar ekstra)</option>
+        <option value="Anna utemøbel (spesialbestilling)" data-p="0">Anna utemøbel</option>
+      </select></label>
+      <label for="f-qty">Tal<input id="f-qty" name="Tal" type="number" min="1" max="50" value="1" inputmode="numeric" required></label>
+    </div>
+    <label for="f-msg"><span id="msglbl">Melding (valfritt)</span><textarea id="f-msg" name="Mål og design" rows="4" placeholder="Til dømes ønskt hentedag"></textarea></label>
+    <div class="sum"><span id="sumlbl">Totalt</span><strong id="sum">1 700 kr</strong></div>
+    <button class="btn" type="submit" id="send">Send bestilling</button>
+    <div class="out" id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:30px max(5vw,16px);font-size:14px;color:var(--soft)}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot img{width:54px}
+</style>
+<footer class="foot"><div class="wrap"><img src="img/logo-gull.png" alt=""><span>© 2026 Valldal Tremøblar EB, elevbedrift ved Valldal skule</span></div></footer>
+
+<script>
+/* ===== INNSTILLINGAR: endre berre her ===== */
+const OPPSETT={
+  epost:"ingjiiii@gmail.com",   // bestillingane går hit
+  visEpost:true,                // vis adressa på sida
+  autosvar:"Tusen takk for at du valde Valldal Tremøblar EB! Vi har fått bestillinga di. Vi skal sjå på henne og kome tilbake til deg med pris så snart vi kan.\n\nMed venleg helsing\nValldal Tremøblar EB\nElevbedrift ved Valldal skule",
+};
+/* Lagerstatus står i fila lager.json */
+</script>
+<script>
+{
+const pics=[["benk-1","Framfrå","w t"],["sete","Breie setebord",""],["bein","Bein og skråstag","t"],["bak-detalj","Kraftige bein",""],["bak","Heile baksida","w"],["bak-skra","Baksida på skrå",""]];
+document.getElementById('grid').innerHTML=pics.map(([f,c,k])=>`<figure class="${k}"><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const team=[["Truls Andre Remset","Dagleg leiar"],["Tor-Bjørn Remset","Produksjonssjef"],["Markus Hjelle","Sal og marknadsføring"],["Torvald Sunde","Økonomiansvarleg"]];
+document.getElementById('team').innerHTML=team.map(([n,r])=>`<div><dt>${n}</dt><dd>${r}</dd></div>`).join('');
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('nb-NO').replace(/\s/g,' ')+' kr';
+const upd=()=>{const o=$('f-prod').selectedOptions[0],p=+o.dataset.p,q=Math.max(1,+$('f-qty').value||1);
+  $('sum').textContent=p?fmt(p*q):'Pris etter avtale';$('sumlbl').textContent=p?`Totalt for ${q} benk${q>1?'ar':''}`:'Vi sender deg pris';
+  $('msglbl').textContent=p?'Melding (valfritt)':'Mål og design';$('f-msg').required=!p;
+  $('f-msg').placeholder=p?'Til dømes ønskt hentedag':'Skriv mål (lengde, breidde, høgd) og korleis det skal sjå ut. Du kan òg lenke til eit bilete.'};
+['f-prod','f-qty'].forEach(id=>$(id).addEventListener('input',upd));upd();
+$('form').action='https://formsubmit.co/'+OPPSETT.epost;
+$('h-auto').value=OPPSETT.autosvar.replace(/\\n/g,'\n');
+$('h-next').value=new URL('takk.html',location.href).href;
+if(OPPSETT.visEpost&&OPPSETT.epost){$('mail').textContent=OPPSETT.epost;$('mail').href='mailto:'+OPPSETT.epost;$('mailrow').hidden=false}
+fetch('lager.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const rows=Object.entries(d).filter(([k])=>!k.startsWith('_'));
+  if(!rows.length)return;const box=$('stock');box.textContent='';
+  for(const [k,v] of rows){const r=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=k;s.textContent=typeof v==='number'?(v>0?v+' stk':'Utselt, kan bestillast'):String(v);r.append(b,s);box.append(r)}
+}).catch(()=>{});
+$('form').addEventListener('submit',e=>{
+  const o=$('out');
+  if(!$('form').checkValidity()){e.preventDefault();o.classList.add('on');o.textContent=!$('f-name').value.trim()?'Skriv inn namnet ditt.':!$('f-mail').validity.valid?'Skriv inn ei gyldig e-postadresse, så vi kan svare deg.':'Skriv mål og design, så vi kan gi deg pris.';$('form').reportValidity();return}
+  const prod=$('f-prod').value,q=$('f-qty').value;
+  $('h-subject').value=`Ny bestilling: ${prod}, ${q} stk, frå ${$('f-name').value.trim()}`;
+  $('h-pris').value=$('sum').textContent;
+  $('send').textContent='Sender …';
+});
+}
+</script>
+</body>
+</html>
