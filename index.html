@@ -289,7 +289,7 @@ if(OPPSETT.visEpost&&OPPSETT.epost){$('mail').textContent=OPPSETT.epost;$('mail'
 fetch(OPPSETT.lagerUrl||'lager.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const rows=Object.entries(d).filter(([k])=>!k.startsWith('_'));
   if(!rows.length)return;const box=$('stock');box.textContent='';
-  for(const [k,v] of rows){const r=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=k;s.textContent=typeof v==='number'?(v>0?v+' stk':'Utselt, kan bestillast'):String(v);r.append(b,s);box.append(r)}
+  for(let [k,v] of rows){if(typeof v==='string'&&/^\s*\d+\s*$/.test(v))v=+v;const r=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=k;s.textContent=typeof v==='number'?(v>0?v+' stk':'Utselt, kan bestillast'):String(v);r.append(b,s);box.append(r)}
 }).catch(()=>{});
 $('form').addEventListener('submit',e=>{
   const o=$('out');
